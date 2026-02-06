@@ -1,0 +1,6 @@
+<odoo>
+    <menuitem id = "estate_property_root" name = "Real Estate"/>
+
+    <menuitem id = "estate_property_advertisements" name = "Advertisements" parent = "estate_property_root" sequence = "1" action = "estate_property_actions"/>
+    <menuitem id="estate_property_properties" name="Properties" parent="estate_property_advertisements" action="estate_property_actions" sequence="2"/>
+</odoo>
